@@ -1,0 +1,35 @@
+.file-info-sidebar-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  &__user {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    margin-left: 6px;
+    color: var(--color-text-accent);
+    cursor: pointer;
+
+    @media (hover: hover) {
+      &:hover {
+        color: var(--color-text-accent-hover);
+      }
+    }
+
+    &:active {
+      color: var(--color-text-accent-pressed);
+    }
+  }
+
+  &__date-user {
+    display: flex;
+    position: relative;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  &__date {
+    flex: none;
+  }
+}
